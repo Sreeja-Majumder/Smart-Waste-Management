@@ -1,0 +1,102 @@
+.waste-guide {
+  background: #fff;
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.guide-heading {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.waste-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.waste-card {
+  position: relative;
+  border-radius: 15px;
+  padding: 22px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.waste-card:hover {
+  transform: scale(1.06);
+}
+
+.waste-card h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 28px;
+}
+
+.recyclable {
+  background: #eef6ff;
+  border: 2px solid #1e88e5;
+  color: #1e88e5;
+}
+
+.organic {
+  background: #eefcf1;
+  border: 2px solid #43a047;
+  color: #43a047;
+}
+
+.hazardous {
+  background: #fff1f1;
+  border: 2px solid #e53935;
+  color: #e53935;
+}
+
+.tooltip {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -15px;
+  background: #222;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  white-space: nowrap;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.waste-card:hover .tooltip {
+  opacity: 1;
+  bottom: -40px;
+}
+
+@media (max-width: 768px) {
+  .waste-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tooltip {
+    position: static;
+    transform: none;
+    margin-top: 15px;
+    opacity: 1;
+  }
+}
+.active-card {
+  border: 3px solid #2e7d32;
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.waste-card {
+  cursor: pointer;
+  transition: 0.3s;
+}

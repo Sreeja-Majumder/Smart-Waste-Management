@@ -1,0 +1,15 @@
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.card h3 {
+  font-size: 35px;
+  color: green;
+}
+
+.card p {
+  color: gray;
+}

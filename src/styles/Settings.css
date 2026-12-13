@@ -1,0 +1,205 @@
+.settings-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.settings-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.settings-card h2 {
+  margin-bottom: 20px;
+}
+
+.settings-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+}
+
+.settings-card > button {
+  background: green;
+  color: white;
+}
+
+.settings-card label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+.dark .settings-card {
+  background: #2a2a2a;
+  color: white;
+}
+
+.dark input {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+.settings-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dark-toggle {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.password-box {
+  position: relative;
+}
+
+.password-box input {
+  width: 100%;
+  padding-right: 50px;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  border: none;
+  background: transparent;
+  color: #666;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 0;
+}
+
+body.dark .eye-btn {
+  color: white;
+}
+
+.notify-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.notify-item:last-child {
+  border-bottom: none;
+}
+
+.notify-item h4 {
+  margin-bottom: 5px;
+}
+
+.notify-item p {
+  color: gray;
+  font-size: 14px;
+}
+
+/* Dark Mode Switch */
+.switch {
+  position: relative;
+  width: 55px;
+  height: 28px;
+}
+
+.switch input {
+  display: none;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background: #ccc;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: "";
+  width: 22px;
+  height: 22px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  left: 3px;
+  top: 3px;
+  transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+  background: green;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(27px);
+}
+
+/* Better checkbox styling */
+.notify-item input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: green;
+}
+
+/* Dark Mode */
+body.dark,
+body.dark .layout,
+body.dark .content {
+  background: #121212;
+  color: white;
+}
+
+body.dark .settings-card {
+  background: #1f1f1f;
+  color: white;
+}
+
+body.dark input {
+  background: #2a2a2a;
+  color: white;
+  border: 1px solid #444;
+}
+
+body.dark .notify-item {
+  border-bottom: 1px solid #333;
+}
+
+body.dark .notify-item p {
+  color: #bbb;
+}
+
+body.dark .topbar h1,
+body.dark .settings-card h2 {
+  color: white;
+}
+body,
+.layout,
+.content {
+  background: #f5f5f5;
+  color: black;
+}
+body.dark .topbar h1,
+body.dark .dashboard-title h1,
+body.dark .settings-card h2 {
+  color: white;
+}
+body:not(.dark) .topbar h1,
+body:not(.dark) .dashboard-title h1,
+body:not(.dark) .settings-card h2 {
+  color: black;
+}

@@ -1,0 +1,18 @@
+import express from 'express'
+import {
+  createSchedule,
+  getAllSchedules,
+  updateSchedule,
+  markScheduleComplete,
+  deleteSchedule,
+} from '../controllers/scheduleController.js'
+
+const router = express.Router()
+
+router.post('/', createSchedule)
+router.get('/', getAllSchedules)
+router.put('/:id', updateSchedule)
+router.put('/:id/complete', markScheduleComplete)
+router.delete('/:id', deleteSchedule)
+
+export default router
